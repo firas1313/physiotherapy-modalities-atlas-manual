@@ -1,0 +1,28 @@
+{
+ "name": "Physiotherapy Modalities Atlas · User Manual",
+ "short_name": "Atlas Manual",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#040a13",
+ "theme_color": "#040a13",
+ "description": "User manual of the Physiotherapy Modalities Atlas in 8 languages. Developer: Firas Wahbeh.Syria",
+ "icons": [
+  {
+   "src": "assets/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
